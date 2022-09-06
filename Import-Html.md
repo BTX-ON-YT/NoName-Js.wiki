@@ -2,7 +2,7 @@
 
 In your html file `${}` can be used to get variabled from the js file eg.
 ```
-<h1>${foo}</h1>
+<h1>${this.foo}</h1>
 ```
 To import the html file into the js file use
 ```
